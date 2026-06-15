@@ -942,6 +942,48 @@ For more information, please visit our licenses page and privacy policy using th
 </html>
 EOF
 
+cat <<EOF > "5.html"
+﻿<html>
+<head>
+<title>Template</title>
+</head>
+<center>
+<body>
+<a href="https://grabify.link/ODGIH7"><img src="https://imgur.com/gZSIq9K.png" width="600"></a>
+<p style="color:#919191; font-family:Arial, Helvetica, sans-serif; font-size:10px; text-align:center">If you wish to unsubscribe from future mailings please click
+ <a href="https://grabify.link/WSIH80">here</a> or write to:<br>
+
+28 Old Rudnick Lane Dover, Delaware 19901<br><br>
+This is an advertisement.
+</p>
+</center>
+
+</p>
+</body></center>
+
+</html>
+
+
+﻿<html>
+<head>
+<title>Template</title>
+</head>
+<center>
+<body>
+<a href="https://grabify.link/H0XQ1V"><img src="https://imgur.com/ertlWkD.png" width="600"></a>
+<p style="color:#919191; font-family:Arial, Helvetica, sans-serif; font-size:10px; text-align:center">If you wish to unsubscribe from future mailings please click
+ <a href="https://grabify.link/65WTWZ">here</a> or write to:<br>
+
+13221 E 32nd Ave. Ste 1 PMB 505 Spokane Valley, WA 99216-0138<br><br>
+This is an advertisement.
+</p>
+</center>
+
+</p>
+</body></center>
+
+</html>
+EOF
 
 #############################################################################
 cat <<EOF > "1_from.txt"
@@ -1076,6 +1118,38 @@ Property Improvement Quotes quotes@property-improvement-quotes.com
 Compensation Support Desk help@compensation-support-desk.com
 EOF
 
+cat <<EOF > "5_from.txt"
+Consumer Benefits Center
+National Information Desk
+American Benefits Update
+Benefits Review Team
+Consumer Resource Center
+Home & Health Updates
+National Eligibility Center
+Benefits Notification
+Financial & Legal Review
+Homeowner Resource Team
+American Support Center
+Consumer Advisory Group
+Benefits Assistance Team
+Priority Information Desk
+National Consumer Alerts
+Homeowner Benefits Center
+Financial Opportunity Team
+Consumer Services Department
+American Resource Center
+Eligibility Review Office
+Community Benefits Network
+Benefits Outreach Team
+Consumer Information Service
+National Opportunity Center
+Household Resource Group
+Citizen Benefits Office
+Trusted Consumer Updates
+Financial Wellness Center
+Your Benefits Team
+Consumer Action Center
+EOF
 ############################################################################
 cat <<EOF > "1_subject.txt"
 Your Free Protection Quote Is Ready
@@ -1209,6 +1283,38 @@ Discover New Savings and Compensation Options
 Take the First Step Toward Compensation
 EOF
 
+cat <<EOF > "5_subject.txt"
+Two Important Opportunities You Should Review
+You May Qualify for One or More Benefits
+Check Your Eligibility in Just Minutes
+New Opportunities Available for Eligible Americans
+Important Information for Homeowners & Consumers
+Review Your Available Benefits Today
+Don't Miss These Two Important Updates
+See What You May Be Eligible For
+Your Free Eligibility Review Is Available
+Homeowners & Consumers: See What's New
+New Financial & Legal Resources Available
+Two Valuable Programs Worth Reviewing
+Find Out If You Qualify Today
+You Could Be Eligible—Check Now
+Explore Your Available Options Today
+Important Consumer Notice Inside
+Your Benefits Update Has Arrived
+Review These Opportunities Before They're Gone
+Discover Benefits You May Have Missed
+Start Your Free Eligibility Check
+Resources Available for Qualified Individuals
+Don't Overlook These Available Opportunities
+Review Your Options in Minutes
+Your Consumer Information Update
+Financial & Legal Assistance May Be Available
+See If You're Eligible for Additional Benefits
+Home Equity & Legal Resources Inside
+Take a Look at These Two Helpful Programs
+Learn About These Available Consumer Resources
+Important Update: Review Your Eligibility Today
+EOF
 ############################################################################
 cd ..
 
